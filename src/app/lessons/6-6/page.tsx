@@ -159,7 +159,7 @@ export default function LessonSixSixPage() {
         </section>
         <nav aria-label="강의 이동" className="mt-12 pt-8 border-t flex flex-wrap justify-between gap-4 text-sm">
           <Link href="/lessons/6-5">← 6-5. Q표본 검토와 파일럿</Link>
-          <span className="text-gray-500">7-1. 연구질문에서 P표본의 참여 조건 정하기 · 예정</span>
+          <Link href="/lessons/7-1">7-1. 연구질문에서 P표본의 참여 조건 정하기 →</Link>
         </nav>
       </div>
     </div>

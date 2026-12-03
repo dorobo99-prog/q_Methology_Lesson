@@ -348,7 +348,14 @@ export const CURRICULUM: Part[] = [
         num: "7장",
         title: "P표본 선정과 Q분류 시행 실습",
         lessons: [
-          { id: "7-1", order: 701, status: "locked", title: "연구질문에서 P표본의 참여 조건 정하기" },
+          {
+            id: "7-1", order: 701, status: "open",
+            title: "연구질문에서 P표본의 참여 조건 정하기",
+            href: "/lessons/7-1",
+            description: "류승훈의 연구에서 지휘받는 대원이 참여한 이유를 살펴보고, 자기 연구질문에 맞는 참여 조건과 선정 근거를 한 문장씩 씁니다.",
+            image: "/images/4-4-card-05-p-set-from-research-question.webp",
+            publishedAt: "2026-12-03",
+          },
           { id: "7-2", order: 702, status: "locked", title: "관점 다양성을 위한 참여자 선정표 만들기" },
           { id: "7-3", order: 703, status: "locked", title: "P표본 규모와 모집계획 정당화" },
           { id: "7-4", order: 704, status: "locked", title: "Q분류 지시문과 과제 설계 실습" },
