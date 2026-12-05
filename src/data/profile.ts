@@ -6,7 +6,7 @@ export type Paper = {
   doi?: string;
 };
 
-export type Presentation = [dateLabel: string, title: string, venue: string];
+export type Presentation = [year: string, title: string, venue: string];
 export type Award = [title: string, year: string];
 
 export const papers: Paper[] = [
@@ -40,7 +40,7 @@ export const papers: Paper[] = [
 ];
 
 export const presentations: Presentation[] = [
-  ["2026. 12. 4.(금)", "정책네트워크 관점에서 본 소방안전교부세 예산담당자의 판단과 업무관계: Q방법론과 사회연결망분석을 활용한 사례연구", "한국정책학회 동계학술대회"],
+  ["2026", "정책네트워크 관점에서 본 소방안전교부세 예산담당자의 판단과 업무관계: Q방법론과 사회연결망분석을 활용한 사례연구", "한국정책학회 동계학술대회"],
   ["2026", "위험정보의 예산화 과정: 소방예산 위험판단의 주관성 구조", "한국행정학회 하계학술대회"],
   ["2026", "재난연구의 방법론적 편향과 주관성 분석의 공백 — Q방법론의 필요성에 관한 실증적 검토", "한국정책분석평가학회 춘계학술대회"],
   ["2026", "소방공무원의 소방예산 위험판단에 관한 연구", "한국정책학회 춘계학술대회"],

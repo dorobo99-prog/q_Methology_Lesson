@@ -181,10 +181,10 @@ export default function HomePage() {
               <h3 className="mb-5 font-semibold" style={{ fontSize: "21px" }}>학회 발표</h3>
               <div className="relative pl-5">
                 <div className="absolute bottom-2 left-[6px] top-2 w-px" style={{ background: "var(--gray-200)" }} />
-                {presentations.map(([dateLabel, title, venue]) => (
-                  <div key={`${dateLabel}-${title}`} className="relative pb-5 pl-6 last:pb-0">
+                {presentations.map(([year, title, venue]) => (
+                  <div key={`${year}-${title}`} className="relative pb-5 pl-6 last:pb-0">
                     <div className="absolute left-[-14px] top-1.5 h-2 w-2 rounded-full border-2" style={{ background: "var(--brand)", borderColor: "var(--gray-100)" }} />
-                    <p className="mb-0.5 text-[11px] font-semibold tracking-[0.3px]" style={{ color: "var(--brand)" }}>{dateLabel}</p>
+                    <p className="mb-0.5 text-[11px] font-semibold tracking-[0.3px]" style={{ color: "var(--brand)" }}>{year}</p>
                     <p className="text-sm leading-relaxed" style={{ color: "rgba(0,0,0,0.8)" }}>{title}<br /><span className="text-xs" style={{ color: "rgba(0,0,0,0.48)" }}>{venue}</span></p>
                   </div>
                 ))}
