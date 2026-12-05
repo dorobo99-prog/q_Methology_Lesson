@@ -67,7 +67,7 @@ export default function LessonSevenOnePage() {
         </section>
         <nav aria-label="강의 이동" className="mt-12 pt-8 border-t flex flex-wrap justify-between gap-4 text-sm">
           <Link href="/lessons/6-6">← 6-6. Q표본 개발 과정 기록과 방법 문단 작성</Link>
-          <span className="text-gray-500">7-2. 관점 다양성을 위한 참여자 선정표 만들기 · 예정</span>
+          <Link href="/lessons/7-2">7-2. 관점 다양성을 위한 참여자 선정표 만들기 →</Link>
         </nav>
       </div>
     </div>
