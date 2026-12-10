@@ -88,7 +88,7 @@ export default function LessonSevenTwoPage() {
         </section>
         <nav aria-label="강의 이동" className="mt-12 flex flex-wrap justify-between gap-4 border-t pt-8 text-sm">
           <Link href="/lessons/7-1">← 7-1. 연구질문에서 P표본의 참여 조건 정하기</Link>
-          <span className="text-gray-500">7-3. P표본 규모와 모집계획 정당화 · 예정</span>
+          <Link href="/lessons/7-3">7-3. P표본 규모와 모집계획 정당화 →</Link>
         </nav>
       </div>
     </div>
