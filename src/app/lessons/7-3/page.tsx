@@ -59,7 +59,7 @@ export default function LessonSevenThreePage() {
         </section>
         <nav aria-label="강의 이동" className="mt-12 flex flex-wrap justify-between gap-4 border-t pt-8 text-sm">
           <Link href="/lessons/7-2">← 7-2. 관점 다양성을 위한 참여자 선정표 만들기</Link>
-          <span className="text-gray-500">7-4. Q분류 지시문과 과제 설계 실습 · 예정</span>
+          <Link href="/lessons/7-4">7-4. Q분류 지시문과 과제 설계 실습 →</Link>
         </nav>
       </div>
     </div>
