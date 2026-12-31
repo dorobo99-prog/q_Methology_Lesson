@@ -66,7 +66,7 @@ export default function LessonSevenFourPage() {
         </section>
         <nav aria-label="강의 이동" className="mt-12 flex flex-wrap justify-between gap-4 border-t pt-8 text-sm">
           <Link href="/lessons/7-3">← 7-3. P표본 규모와 모집계획 정당화</Link>
-          <span className="text-gray-500">7-5. 강제·비강제분포와 격자 설계 실습 · 예정</span>
+          <Link href="/lessons/7-5">7-5. 강제·비강제분포와 격자 설계 실습 →</Link>
         </nav>
       </div>
     </div>

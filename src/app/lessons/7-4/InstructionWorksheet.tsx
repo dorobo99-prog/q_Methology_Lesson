@@ -1,45 +1,38 @@
 "use client";
 
 import { useEffect, useState } from "react";
+import { instructionStorageKey, readInstructionDraft, type InstructionDraft } from "./instruction-draft";
 
-const storageKey = "q-course:7-4:instruction:v1";
 // Match the saved draft format from the 7-3 recruitment worksheet.
 const recruitmentStorageKey = "q-course:7-3:recruitment:v1";
 
 const fields = [
   { key: "experience", label: "7-3 모집계획에서 확보할 경험", rows: 3 },
   { key: "instruction", label: "참여자에게 제시할 Q분류 지시문", rows: 4 },
-  { key: "procedure", label: "과제 순서와 배열 양끝의 문구", rows: 5 },
+  { key: "procedure", label: "Q분류 과제 순서", rows: 5 },
+  { key: "leftLabel", label: "배열 왼쪽 끝 문구", rows: 2 },
+  { key: "rightLabel", label: "배열 오른쪽 끝 문구", rows: 2 },
   { key: "pilot", label: "예비 시행에서 확인할 질문과 수정 메모", rows: 4 },
 ] as const;
 
-type Draft = Partial<Record<(typeof fields)[number]["key"], string>>;
-
 export default function InstructionWorksheet() {
-  const [draft, setDraft] = useState<Draft>({});
+  const [draft, setDraft] = useState<InstructionDraft>({});
   const [storageError, setStorageError] = useState(false);
   const [importNotice, setImportNotice] = useState("");
 
   useEffect(() => {
     try {
-      const saved = localStorage.getItem(storageKey);
-      if (saved) {
-        const parsed = JSON.parse(saved);
-        const entries = fields.flatMap(({ key }) =>
-          typeof parsed?.[key] === "string" ? [[key, parsed[key]]] : [],
-        );
-        setDraft(Object.fromEntries(entries));
-      }
+      setDraft(readInstructionDraft());
     } catch {
       setStorageError(true);
     }
   }, []);
 
-  function updateDraft(key: keyof Draft, value: string) {
+  function updateDraft(key: keyof InstructionDraft, value: string) {
     const next = { ...draft, [key]: value };
     setDraft(next);
     try {
-      localStorage.setItem(storageKey, JSON.stringify(next));
+      localStorage.setItem(instructionStorageKey, JSON.stringify(next));
       setStorageError(false);
     } catch {
       setStorageError(true);
@@ -79,6 +72,7 @@ export default function InstructionWorksheet() {
       {fields.map(({ key, label, rows }) => (
         <label key={key} className="block text-sm font-semibold">
           {label}
+          {key === "leftLabel" && <span className="mt-1 block font-normal text-slate-600">양끝 문구를 따로 적어 두면 7-5 격자에 바로 가져올 수 있습니다.</span>}
           <textarea
             className="mt-1 block w-full rounded-md border border-slate-400 bg-white p-2 text-base font-normal leading-6 focus:outline-2 focus:outline-blue-700"
             rows={rows}
