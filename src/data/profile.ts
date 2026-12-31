@@ -11,6 +11,13 @@ export type Award = [title: string, year: string];
 
 export const papers: Paper[] = [
   {
+    journal: "한국행정학보 · 2026",
+    kciGrade: "KCI우수등재",
+    title: "소방공무원의 소방예산 위험판단에 관한 연구: 단절균형이론과 신호탐지이론에 기초한 Q방법론 분석을 중심으로",
+    meta: "백승창 & 이동규 · 60(4), 441-463",
+    doi: "https://doi.org/10.18333/KPAR.60.4.441",
+  },
+  {
     journal: "한국정책학회보 · 2026",
     kciGrade: "KCI우수등재",
     title: "커뮤니티 위험 경감(Community Risk Reduction)에 대한 재난관리 실무자의 주관성 연구",

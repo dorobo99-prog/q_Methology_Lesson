@@ -150,7 +150,7 @@ export default function HomePage() {
           </div>
 
           <div className="mb-12 grid overflow-hidden rounded-xl border sm:grid-cols-3" style={{ borderColor: "var(--gray-200)" }}>
-            <div className="bg-white px-5 py-6 text-center"><div className="text-[40px] font-semibold leading-none">{papers.length}</div><div className="mt-1 text-xs" style={{ color: "rgba(0,0,0,0.48)" }}>KCI 등재 논문</div></div>
+            <div className="bg-white px-5 py-6 text-center"><div className="text-[40px] font-semibold leading-none">{papers.length}</div><div className="mt-1 text-xs" style={{ color: "rgba(0,0,0,0.48)" }}>학술지 논문</div></div>
             <div className="border-y bg-white px-5 py-6 text-center sm:border-x sm:border-y-0" style={{ borderColor: "var(--gray-200)" }}><div className="text-[40px] font-semibold leading-none">{presentations.length}</div><div className="mt-1 text-xs" style={{ color: "rgba(0,0,0,0.48)" }}>학회 발표</div></div>
             <div className="bg-white px-5 py-6 text-center"><div className="text-[40px] font-semibold leading-none">{awards.length}</div><div className="mt-1 text-xs" style={{ color: "rgba(0,0,0,0.48)" }}>수상</div></div>
           </div>
